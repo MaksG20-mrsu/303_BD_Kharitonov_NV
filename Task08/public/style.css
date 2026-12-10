@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f3f6f5;
+    color: #1f2d2b;
+    font: 16px/1.5 system-ui, sans-serif;
+}
+
+.site-header {
+    background: #1f6f78;
+}
+
+nav, main {
+    max-width: 860px;
+    margin-inline: auto;
+    padding-inline: 1rem;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1.5rem;
+    padding-block: .8rem;
+}
+
+nav a {
+    color: #fff;
+}
+
+main {
+    padding-block: 1.4rem 2rem;
+}
+
+h1 {
+    margin: 0 0 1rem;
+    font-size: 1.65rem;
+}
+
+a {
+    color: #17575f;
+    text-underline-offset: .18em;
+}
+
+.page-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+    gap: .7rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.page-links a {
+    display: block;
+    padding: .9rem 1rem;
+    background: #fff;
+    border: 1px solid #c5d6d4;
+    border-radius: 5px;
+}
+
+form {
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border: 1px solid #c5d6d4;
+    border-radius: 5px;
+    background: #fff;
+}
+
+.fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: .75rem 1rem;
+}
+
+label, legend {
+    font-weight: 600;
+}
+
+.fields input, .fields select {
+    display: block;
+    width: 100%;
+    margin-top: .2rem;
+    padding: .43rem .55rem;
+    color: inherit;
+    border: 1px solid #9db4b1;
+    border-radius: 4px;
+    background: #fff;
+    font: inherit;
+}
+
+.fields select:disabled {
+    background: #eef2f1;
+    color: #7b8b89;
+}
+
+fieldset {
+    min-width: 0;
+    margin: .9rem 0 0;
+    border: 1px solid #c5d6d4;
+    border-radius: 4px;
+}
+
+.checkbox {
+    display: block;
+    font-weight: 400;
+}
+
+button {
+    margin-top: 1rem;
+    padding: .5rem .95rem;
+    border: 1px solid #1f6f78;
+    border-radius: 4px;
+    background: #1f6f78;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #17575f;
+}
+
+:focus-visible {
+    outline: 2px solid #1d8fa0;
+    outline-offset: 2px;
+}
+
+.notice, .error {
+    padding: .6rem .8rem;
+    border-radius: 4px;
+}
+
+.notice {
+    color: #1b5a38;
+    background: #e5f4ea;
+}
+
+.error {
+    color: #8c2525;
+    background: #fbecec;
+}
